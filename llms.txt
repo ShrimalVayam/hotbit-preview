@@ -1,0 +1,26 @@
+# Hotbit Infosoft
+
+> Hotbit Infosoft builds the websites, apps and AI that turn enquiries into booked work, and tests and secures what it builds. 15+ years of engineering, headquartered in Indore, India, working with clients across the US, Canada, the UK and Europe.
+
+## Services
+
+- [AI Lead Capture](https://hotbitinfosoft.com/services/ai-lead-capture/): Every enquiry answered in minutes, qualified and booked into your calendar, using the tools you already run.
+- [Website & App Development](https://hotbitinfosoft.com/services/product-engineering/): Websites and apps that turn visitors into enquiries, load fast and are easy for your team to update.
+- [AI Automation](https://hotbitinfosoft.com/services/ai-automation/): Quotes, scheduling, follow-ups and paperwork handled automatically, with people approving what matters.
+- [Custom AI Agents](https://hotbitinfosoft.com/services/custom-ai-agents/): Software that carries out multi-step work across your systems, inside rules you set and approvals you control.
+- [AI Integration](https://hotbitinfosoft.com/services/ai-integration/): Connect AI to the data and software you already pay for, so answers come from your systems, with permissions intact.
+- [AI-Native Product & Feature Development](https://hotbitinfosoft.com/services/ai-native-product-development/): AI features customers trust, with running costs that still make sense as usage grows.
+- [AI QA & Evaluation](https://hotbitinfosoft.com/services/ai-qa-evaluation/): Proof that AI answers correctly before launch and stays correct afterwards, retested on every change.
+- [AI Security Analysis](https://hotbitinfosoft.com/services/ai-security/): Find how AI systems can be misused before attackers do, with a report security reviewers can sign off.
+
+## Guides
+
+- [Moving AI Agents from Pilot to Production: A 2026 Playbook](https://hotbitinfosoft.com/insights/ai-agents-pilot-to-production/): Why most AI agent pilots stall, and an eight-week, engineering-led path to get one workflow safely into production.
+- [Securing Agentic AI Against Prompt Injection: A Practical Guide](https://hotbitinfosoft.com/insights/agentic-ai-prompt-injection-security/): Prompt injection cannot be filtered away. Seven layers of defence that keep AI agents safe when they read untrusted content.
+- [How to Test and Evaluate LLM Features: A Practical Framework](https://hotbitinfosoft.com/insights/how-to-test-llm-features/): A step-by-step framework for testing non-deterministic AI: datasets, metrics, LLM-as-judge, CI release gates and production monitoring.
+
+## Company
+
+- [About Hotbit Infosoft](https://hotbitinfosoft.com/about-us/)
+- [Responsible AI Policy](https://hotbitinfosoft.com/responsible-ai/)
+- [Contact](https://hotbitinfosoft.com/contact-us/)

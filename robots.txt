@@ -1,0 +1,3 @@
+# Preview build. Not the production site: do not index.
+User-agent: *
+Disallow: /

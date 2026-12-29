@@ -1,0 +1,20 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Robots-Tag", "value": "noindex, nofollow" }
+      ]
+    }
+  ],
+  "redirects": [
+    { "source": "/what-we-do", "destination": "/services/", "permanent": true },
+    { "source": "/ai-automation", "destination": "/services/ai-automation/", "permanent": true },
+    { "source": "/product-engineering", "destination": "/services/product-engineering/", "permanent": true },
+    { "source": "/business-transformation", "destination": "/services/product-engineering/", "permanent": true },
+    { "source": "/cloud", "destination": "/services/product-engineering/", "permanent": true },
+    { "source": "/team-as-a-service", "destination": "/services/product-engineering/", "permanent": true },
+    { "source": "/games", "destination": "/", "permanent": true }
+  ]
+}

@@ -1,0 +1,9 @@
+# 301 redirects from the previous site (Netlify and Cloudflare Pages format)
+/what-we-do/              /services/                        301
+/ai-automation/           /services/ai-automation/          301
+/product-engineering/     /services/product-engineering/    301
+/business-transformation/ /services/product-engineering/    301
+/cloud/                   /services/product-engineering/    301
+/team-as-a-service/       /services/product-engineering/    301
+/games/                   /                                 301
+# Existing blog posts: add one line per old post URL here, pointing at its /insights/ equivalent.

@@ -86,7 +86,7 @@
       const names = top.map(k => { const c = cards.find(x => x.dataset.service === k); return `<a href="${c.getAttribute('href')}">${$('h3', c).textContent}</a>`; });
       out.innerHTML = names.length
         ? 'Start with ' + names.join(' and ') + '.'
-        : 'Not sure yet? Tell us the problem and we will tell you which service fits. <a href="/contact-us/#book">Book a discovery call</a>';
+        : 'Not sure yet? Tell us the problem and we will tell you which service fits. <a href="/hotbit-preview/contact-us/#book">Book a discovery call</a>';
     });
   }
 
